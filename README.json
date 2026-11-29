@@ -72,7 +72,7 @@
             "open_issues": 441,
             "owner": "google",
             "repo": "yapf",
-            "stars": 13990,
+            "stars": 13989,
             "topics": [
               "formatter",
               "google",
@@ -198,10 +198,10 @@
             "language": "Python",
             "license": "NOASSERTION",
             "last_commit": "2026-11-27T12:45:57Z",
-            "open_issues": 419,
+            "open_issues": 422,
             "owner": "microsoft",
             "repo": "pyright",
-            "stars": 15766,
+            "stars": 15767,
             "topics": []
           },
           "first_seen": "2026-08-28T06:06:44.719Z"
@@ -355,10 +355,10 @@
             "language": "Rust",
             "license": "Apache-2.0",
             "last_commit": "2026-11-26T07:20:31Z",
-            "open_issues": 58,
+            "open_issues": 59,
             "owner": "PyO3",
             "repo": "maturin",
-            "stars": 5933,
+            "stars": 5938,
             "topics": [
               "cffi",
               "cpython",
@@ -516,7 +516,7 @@
             "open_issues": 26,
             "owner": "wemake-services",
             "repo": "wemake-django-template",
-            "stars": 2280,
+            "stars": 2279,
             "topics": [
               "caddy",
               "cookiecutter",
@@ -548,7 +548,7 @@
             "open_issues": 38,
             "owner": "pyscaffold",
             "repo": "pyscaffold",
-            "stars": 2259,
+            "stars": 2258,
             "topics": [
               "distribution",
               "git",
@@ -578,7 +578,7 @@
             "open_issues": 105,
             "owner": "cjolowicz",
             "repo": "cookiecutter-hypermodern-python",
-            "stars": 1919,
+            "stars": 1918,
             "topics": []
           },
           "first_seen": "2026-08-28T06:06:44.719Z"
@@ -625,7 +625,7 @@
             "open_issues": 73,
             "owner": "TezRomacH",
             "repo": "python-package-template",
-            "stars": 1092,
+            "stars": 1091,
             "topics": [
               "best-practices",
               "codestyle",
@@ -805,7 +805,7 @@
             "language": "Python",
             "license": "MIT",
             "last_commit": "2026-11-22T23:11:26Z",
-            "open_issues": 15,
+            "open_issues": 16,
             "owner": "nat-n",
             "repo": "poethepoet",
             "stars": 2100,
@@ -839,7 +839,7 @@
             "open_issues": 71,
             "owner": "twisted",
             "repo": "towncrier",
-            "stars": 933,
+            "stars": 934,
             "topics": [
               "newsfile",
               "project-management",
@@ -891,7 +891,7 @@
             "language": "Python",
             "license": "GPL-3.0",
             "last_commit": "2026-11-23T08:00:37Z",
-            "open_issues": 1,
+            "open_issues": 4,
             "owner": "greenbone",
             "repo": "autohooks",
             "stars": 204,
@@ -1062,11 +1062,11 @@
             "id": 5625464,
             "language": "Shell",
             "license": "MIT",
-            "last_commit": "2026-11-28T03:19:00Z",
-            "open_issues": 50,
+            "last_commit": "2026-11-28T06:58:53Z",
+            "open_issues": 47,
             "owner": "pyenv",
             "repo": "pyenv",
-            "stars": 45186,
+            "stars": 45188,
             "topics": [
               "python",
               "shell"
@@ -1086,11 +1086,11 @@
             "id": 841835,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-25T21:42:41Z",
-            "open_issues": 373,
+            "last_commit": "2026-11-29T00:08:23Z",
+            "open_issues": 374,
             "owner": "readthedocs",
             "repo": "readthedocs.org",
-            "stars": 8410,
+            "stars": 8411,
             "topics": [
               "docs",
               "mkdocs",
@@ -1165,10 +1165,10 @@
             "language": "Python",
             "license": "Apache-2.0",
             "last_commit": "2026-11-27T11:52:09Z",
-            "open_issues": 1175,
+            "open_issues": 1176,
             "owner": "spack",
             "repo": "spack",
-            "stars": 5182,
+            "stars": 5183,
             "topics": [
               "build-tools",
               "hpc",
@@ -1230,7 +1230,7 @@
             "open_issues": 5,
             "owner": "google",
             "repo": "pytype",
-            "stars": 5034,
+            "stars": 5033,
             "topics": [
               "linter",
               "python",
@@ -1256,10 +1256,10 @@
             "language": "Python",
             "license": "BSD-2-Clause",
             "last_commit": "2026-04-07T15:39:24Z",
-            "open_issues": 470,
+            "open_issues": 471,
             "owner": "pyinvoke",
             "repo": "invoke",
-            "stars": 4785,
+            "stars": 4786,
             "topics": []
           },
           "first_seen": "2026-08-28T06:06:44.719Z"
@@ -1585,7 +1585,7 @@
             "open_issues": 16,
             "owner": "pypyr",
             "repo": "pypyr",
-            "stars": 647,
+            "stars": 646,
             "topics": [
               "automation",
               "cd",
@@ -1705,7 +1705,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T03:53:36.592Z",
+    "last_updated": "2026-11-29T03:01:54.222Z",
     "original_repository_info": {
       "archived": false,
       "description": "An Awesome List of projects using the pyproject.toml Python configuration file.",
